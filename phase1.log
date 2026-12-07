@@ -1,0 +1,675 @@
+18:30:35.904         os_core_unix.c !pjlib 2.18-dev for POSIX initialized
+18:30:35.905         sip_endpoint.c  .Creating endpoint instance...
+18:30:35.911                  pjlib  .epoll I/O Queue created (flags:0x1, ptr=0x799934ebc0d0)
+18:30:35.911         sip_endpoint.c  .Module "mod-msg-print" registered
+18:30:35.911        sip_transport.c  .Transport manager created.
+18:30:35.911           pjsua_core.c  .PJSUA state changed: NULL --> CREATED
+18:30:35.911         sip_endpoint.c  .Module "mod-pjsua-log" registered
+18:30:35.912         sip_endpoint.c  .Module "mod-tsx-layer" registered
+18:30:35.912         sip_endpoint.c  .Module "mod-stateful-util" registered
+18:30:35.912         sip_endpoint.c  .Module "mod-ua" registered
+18:30:35.912         sip_endpoint.c  .Module "mod-100rel" registered
+18:30:35.912         sip_endpoint.c  .Module "mod-pjsua" registered
+18:30:35.912         sip_endpoint.c  .Module "mod-invite" registered
+18:30:35.916                  pjlib  ..epoll I/O Queue created (flags:0x1, ptr=0x62705b7d97e8)
+18:30:35.923         sip_endpoint.c  .Module "mod-evsub" registered
+18:30:35.923         sip_endpoint.c  .Module "mod-presence" registered
+18:30:35.923         sip_endpoint.c  .Module "mod-dlg_even" registered
+18:30:35.923         sip_endpoint.c  .Module "mod-mwi" registered
+18:30:35.923         sip_endpoint.c  .Module "mod-refer" registered
+18:30:35.923         sip_endpoint.c  .Module "mod-pjsua-pres" registered
+18:30:35.923         sip_endpoint.c  .Module "mod-unsolicited-mwi" registered
+18:30:35.923         sip_endpoint.c  .Module "mod-pjsua-im" registered
+18:30:35.923         sip_endpoint.c  .Module "mod-pjsua-options" registered
+18:30:35.923           pjsua_core.c  .2 SIP worker threads created
+18:30:35.923           pjsua_core.c  .pjsua version 2.18-dev for Linux-6.6.87.2/x86_64/glibc-2.31 initialized
+18:30:35.923           pjsua_core.c  .PJSUA state changed: CREATED --> INIT
+18:30:35.923            pjsua_aud.c  Setting null sound device..
+18:30:35.923            pjsua_aud.c  .Opening null sound device..
+18:30:35.923           pjsua_core.c  SIP UDP socket reachable at 127.0.0.1:5060
+18:30:35.923      udp0x62705be2e270  SIP UDP transport started, published address is 127.0.0.1:5060
+18:30:35.923           pjsua_core.c  SIP UDP socket reachable at 127.0.0.1:5062
+18:30:35.923      udp0x62705be31c20  SIP UDP transport started, published address is 127.0.0.1:5062
+18:30:35.923           pjsua_core.c  PJSUA state changed: INIT --> STARTING
+18:30:35.923           pjsua_core.c  .PJSUA state changed: STARTING --> RUNNING
+18:30:35.923            pjsua_acc.c  Adding account: id=sip:uas@127.0.0.1:5062
+18:30:35.923            pjsua_acc.c  .Account sip:uas@127.0.0.1:5062 added with id 0
+18:30:35.923            pjsua_acc.c  Adding account: id=sip:uac@127.0.0.1:5060
+18:30:35.924            pjsua_acc.c  .Account sip:uac@127.0.0.1:5060 added with id 1
+18:30:35.924           pjsua_call.c  Making call with acc #1 to sip:uas@127.0.0.1:5062
+18:30:35.924          pjsua_media.c  .Call 0: initializing media..
+18:30:35.924          pjsua_media.c  ..RTP socket reachable at 172.27.35.55:4000
+18:30:35.924          pjsua_media.c  ..RTCP socket reachable at 172.27.35.55:4001
+18:30:35.924     srtp0x62705be37ea0  ..SRTP transport created
+18:30:35.924          pjsua_media.c  ..RTP socket reachable at 172.27.35.55:4002
+18:30:35.924          pjsua_media.c  ..RTCP socket reachable at 172.27.35.55:4003
+18:30:35.924     srtp0x62705be3fab0  ..SRTP transport created
+18:30:35.924          pjsua_media.c  ..Media index 0 selected for audio call 0
+18:30:35.924      udp0x62705be37870  ..UDP media transport created
+18:30:35.924      udp0x62705be3c870  ..UDP media transport created
+18:30:35.924           pjsua_core.c  ....TX 1430 bytes Request msg INVITE/cseq=25345 (tdta0x62705be47420) to UDP 127.0.0.1:5062:
+INVITE sip:uas@127.0.0.1:5062 SIP/2.0
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport;branch=z9hG4bKPj3bfc768d-c117-40d6-802d-dad2a2a69a0c
+Max-Forwards: 70
+From: sip:uac@127.0.0.1;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: sip:uas@127.0.0.1
+Contact: <sip:uac@127.0.0.1:5060;ob>
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+CSeq: 25345 INVITE
+Allow: PRACK, INVITE, ACK, BYE, CANCEL, UPDATE, INFO, SUBSCRIBE, NOTIFY, REFER, MESSAGE, OPTIONS
+Supported: replaces, 100rel, timer, norefersub
+Require: 100rel
+Session-Expires: 1800
+Min-SE: 90
+Content-Type: application/sdp
+Content-Length:  834
+
+v=0
+o=- 4005558035 4005558035 IN IP4 172.27.35.55
+s=pjmedia
+b=AS:84
+t=0 0
+a=X-nat:0
+m=audio 4000 RTP/AVP 96 97 98 99 3 0 8 9 120 121 122
+c=IN IP4 172.27.35.55
+b=TIAS:64000
+a=rtcp:4001 IN IP4 172.27.35.55
+a=sendrecv
+a=rtpmap:96 speex/16000
+a=rtpmap:97 speex/8000
+a=rtpmap:98 speex/32000
+a=rtpmap:99 iLBC/8000
+a=fmtp:99 mode=30
+a=rtpmap:3 GSM/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:8 PCMA/8000
+a=rtpmap:9 G722/8000
+a=rtpmap:120 telephone-event/16000
+a=fmtp:120 0-16
+a=rtpmap:121 telephone-event/8000
+a=fmtp:121 0-16
+a=rtpmap:122 telephone-event/32000
+a=fmtp:122 0-16
+a=ssrc:1022734981 cname:2f8e2df81c1a8905
+m=text 4002 RTP/AVP 100 98
+c=IN IP4 172.27.35.55
+a=rtcp:4003 IN IP4 172.27.35.55
+a=sendrecv
+a=rtpmap:100 red/1000
+a=fmtp:100 98/98/98
+a=rtpmap:98 t140/1000
+a=ssrc:1887022509 cname:2f8e2df81c1a8905
+
+--end msg--
+[CALL 0 | UAC] CALLING (lastStatus=0)
+18:30:35.924           pjsua_core.c !.RX 1430 bytes Request msg INVITE/cseq=25345 (rdata0x62705be336a8) from UDP 127.0.0.1:5060:
+INVITE sip:uas@127.0.0.1:5062 SIP/2.0
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport;branch=z9hG4bKPj3bfc768d-c117-40d6-802d-dad2a2a69a0c
+Max-Forwards: 70
+From: sip:uac@127.0.0.1;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: sip:uas@127.0.0.1
+Contact: <sip:uac@127.0.0.1:5060;ob>
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+CSeq: 25345 INVITE
+Allow: PRACK, INVITE, ACK, BYE, CANCEL, UPDATE, INFO, SUBSCRIBE, NOTIFY, REFER, MESSAGE, OPTIONS
+Supported: replaces, 100rel, timer, norefersub
+Require: 100rel
+Session-Expires: 1800
+Min-SE: 90
+Content-Type: application/sdp
+Content-Length:  834
+
+v=0
+o=- 4005558035 4005558035 IN IP4 172.27.35.55
+s=pjmedia
+b=AS:84
+t=0 0
+a=X-nat:0
+m=audio 4000 RTP/AVP 96 97 98 99 3 0 8 9 120 121 122
+c=IN IP4 172.27.35.55
+b=TIAS:64000
+a=rtcp:4001 IN IP4 172.27.35.55
+a=sendrecv
+a=rtpmap:96 speex/16000
+a=rtpmap:97 speex/8000
+a=rtpmap:98 speex/32000
+a=rtpmap:99 iLBC/8000
+a=fmtp:99 mode=30
+a=rtpmap:3 GSM/8000
+a=rtpmap:0 PCMU/8000
+a=rtpmap:8 PCMA/8000
+a=rtpmap:9 G722/8000
+a=rtpmap:120 telephone-event/16000
+a=fmtp:120 0-16
+a=rtpmap:121 telephone-event/8000
+a=fmtp:121 0-16
+a=rtpmap:122 telephone-event/32000
+a=fmtp:122 0-16
+a=ssrc:1022734981 cname:2f8e2df81c1a8905
+m=text 4002 RTP/AVP 100 98
+c=IN IP4 172.27.35.55
+a=rtcp:4003 IN IP4 172.27.35.55
+a=sendrecv
+a=rtpmap:100 red/1000
+a=fmtp:100 98/98/98
+a=rtpmap:98 t140/1000
+a=ssrc:1887022509 cname:2f8e2df81c1a8905
+
+--end msg--
+18:30:35.924           pjsua_call.c  .Incoming Request msg INVITE/cseq=25345 (rdata0x62705be336a8)
+18:30:35.925          pjsua_media.c  ..Call 1: initializing media..
+18:30:35.925          pjsua_media.c  ...RTP socket bind() at 0.0.0.0:4000 error: Address already in use
+18:30:35.925          pjsua_media.c  ...RTP socket bind() at 0.0.0.0:4002 error: Address already in use
+18:30:35.925          pjsua_media.c  ...RTP socket reachable at 172.27.35.55:4004
+18:30:35.925          pjsua_media.c  ...RTCP socket reachable at 172.27.35.55:4005
+18:30:35.925     srtp0x79992c014920  ...SRTP transport created
+18:30:35.925          pjsua_media.c  ...RTP socket reachable at 172.27.35.55:4006
+18:30:35.925          pjsua_media.c  ...RTCP socket reachable at 172.27.35.55:4007
+18:30:35.925     srtp0x79992c01c690  ...SRTP transport created
+18:30:35.925          pjsua_media.c  ...Media index 0 selected for audio call 1
+18:30:35.925           pjsua_call.c  ...Answering call 1: code=180
+18:30:35.925           pjsua_call.c  ....Pending answering call 1 upon completion of media transport
+18:30:35.925      udp0x79992c0142f0  ...UDP media transport created
+18:30:35.925      udp0x79992c019450  ...UDP media transport created
+18:30:35.925           pjsua_core.c  .....TX 318 bytes Response msg 100/INVITE/cseq=25345 (tdta0x79992c0264c0) to UDP 127.0.0.1:5060:
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport=5060;received=127.0.0.1;branch=z9hG4bKPj3bfc768d-c117-40d6-802d-dad2a2a69a0c
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: <sip:uas@127.0.0.1>
+CSeq: 25345 INVITE
+Content-Length:  0
+
+
+--end msg--
+[CALL 1 | UAS] INCOMING (lastStatus=100)
+18:30:35.925           pjsua_call.c  ..Answering call 1: code=180
+18:30:35.925           pjsua_core.c  .....TX 523 bytes Response msg 180/INVITE/cseq=25345 (tdta0x79992c02b530) to UDP 127.0.0.1:5060:
+SIP/2.0 180 Ringing
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport=5060;received=127.0.0.1;branch=z9hG4bKPj3bfc768d-c117-40d6-802d-dad2a2a69a0c
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+CSeq: 25345 INVITE
+Contact: <sip:uas@127.0.0.1:5062>
+Allow: PRACK, INVITE, ACK, BYE, CANCEL, UPDATE, INFO, SUBSCRIBE, NOTIFY, REFER, MESSAGE, OPTIONS
+Require: 100rel
+RSeq: 11781
+Content-Length:  0
+
+
+--end msg--
+[CALL 1 | UAS] EARLY (lastStatus=180)
+18:30:35.925           pjsua_core.c !.RX 318 bytes Response msg 100/INVITE/cseq=25345 (rdata0x62705be2fcf8) from UDP 127.0.0.1:5062:
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport=5060;received=127.0.0.1;branch=z9hG4bKPj3bfc768d-c117-40d6-802d-dad2a2a69a0c
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: <sip:uas@127.0.0.1>
+CSeq: 25345 INVITE
+Content-Length:  0
+
+
+--end msg--
+18:30:35.925           pjsua_core.c  .RX 523 bytes Response msg 180/INVITE/cseq=25345 (rdata0x799924001308) from UDP 127.0.0.1:5062:
+SIP/2.0 180 Ringing
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport=5060;received=127.0.0.1;branch=z9hG4bKPj3bfc768d-c117-40d6-802d-dad2a2a69a0c
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+CSeq: 25345 INVITE
+Contact: <sip:uas@127.0.0.1:5062>
+Allow: PRACK, INVITE, ACK, BYE, CANCEL, UPDATE, INFO, SUBSCRIBE, NOTIFY, REFER, MESSAGE, OPTIONS
+Require: 100rel
+RSeq: 11781
+Content-Length:  0
+
+
+--end msg--
+[CALL 0 | UAC] EARLY (lastStatus=180)
+18:30:35.926           pjsua_core.c  ......TX 392 bytes Request msg PRACK/cseq=25346 (tdta0x799924003650) to UDP 127.0.0.1:5062:
+PRACK sip:uas@127.0.0.1:5062 SIP/2.0
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport;branch=z9hG4bKPjc94d0b43-531b-4ecd-8f1e-65f0bb220111
+Max-Forwards: 70
+From: sip:uac@127.0.0.1;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: sip:uas@127.0.0.1;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+CSeq: 25346 PRACK
+RAck: 11781 25345 INVITE
+Content-Length:  0
+
+
+--end msg--
+18:30:35.926           pjsua_core.c !.RX 392 bytes Request msg PRACK/cseq=25346 (rdata0x79992c02d468) from UDP 127.0.0.1:5060:
+PRACK sip:uas@127.0.0.1:5062 SIP/2.0
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport;branch=z9hG4bKPjc94d0b43-531b-4ecd-8f1e-65f0bb220111
+Max-Forwards: 70
+From: sip:uac@127.0.0.1;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: sip:uas@127.0.0.1;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+CSeq: 25346 PRACK
+RAck: 11781 25345 INVITE
+Content-Length:  0
+
+
+--end msg--
+18:30:35.926           pjsua_core.c  .......TX 354 bytes Response msg 200/PRACK/cseq=25346 (tdta0x79992c02f440) to UDP 127.0.0.1:5060:
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport=5060;received=127.0.0.1;branch=z9hG4bKPjc94d0b43-531b-4ecd-8f1e-65f0bb220111
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+CSeq: 25346 PRACK
+Content-Length:  0
+
+
+--end msg--
+18:30:35.926           pjsua_core.c !.RX 354 bytes Response msg 200/PRACK/cseq=25346 (rdata0x799924001308) from UDP 127.0.0.1:5062:
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport=5060;received=127.0.0.1;branch=z9hG4bKPjc94d0b43-531b-4ecd-8f1e-65f0bb220111
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+CSeq: 25346 PRACK
+Content-Length:  0
+
+
+--end msg--
+18:30:36.625           pjsua_call.c !Answering call 1: code=200
+18:30:36.625      inv0x79992c004b60  ..SDP negotiation done: Success
+18:30:36.625          pjsua_media.c  ...Call 1: updating media..
+18:30:36.625          pjsua_media.c  .....Media stream call01:0 is destroyed
+18:30:36.625      udp0x79992c0142f0  ....UDP media transport started
+18:30:36.625            pjsua_aud.c  ....Audio channel update for index 0 for call 1...
+18:30:36.625     strm0x62705be4f638  .....VAD temporarily disabled
+18:30:36.625      udp0x79992c0142f0  .....UDP media transport attached
+18:30:36.625     strm0x62705be4f638  .....Encoder stream started
+18:30:36.625     strm0x62705be4f638  .....Decoder stream started
+18:30:36.625          conf_thread.c  ......Add port 1 (sip:uac@127.0.0.1) queued
+18:30:36.625          pjsua_media.c  ....audio updated, stream #0: speex (sendrecv)
+18:30:36.625          pjsua_media.c  .....Media stream call01:1 is destroyed
+18:30:36.625      udp0x79992c019450  ....UDP media transport started
+18:30:36.625            pjsua_txt.c  ....Text channel update for index 1 for call 1...
+18:30:36.625      udp0x79992c019450  .....UDP media transport attached
+18:30:36.625           txt_stream.c  .....Text stream tstrm0x62705be62aa8 created
+18:30:36.625    tstrm0x62705be62aa8  .....Encoder stream started
+18:30:36.625    tstrm0x62705be62aa8  .....Decoder stream started
+18:30:36.626          pjsua_media.c  ....text updated, stream #1: t140 (sendrecv)
+18:30:36.626      dlg0x79992c004b60  ..No SDP sent so far, sending 2xx now
+18:30:36.626           pjsua_core.c  ....TX 1147 bytes Response msg 200/INVITE/cseq=25345 (tdta0x62705be69440) to UDP 127.0.0.1:5060:
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport=5060;received=127.0.0.1;branch=z9hG4bKPj3bfc768d-c117-40d6-802d-dad2a2a69a0c
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+CSeq: 25345 INVITE
+Allow: PRACK, INVITE, ACK, BYE, CANCEL, UPDATE, INFO, SUBSCRIBE, NOTIFY, REFER, MESSAGE, OPTIONS
+Contact: <sip:uas@127.0.0.1:5062>
+Supported: replaces, 100rel, timer, norefersub
+Session-Expires: 1800;refresher=uac
+Require: timer
+Content-Type: application/sdp
+Content-Length:  525
+
+v=0
+o=- 4005558035 4005558036 IN IP4 172.27.35.55
+s=pjmedia
+b=AS:84
+t=0 0
+a=X-nat:0
+m=audio 4004 RTP/AVP 96 120
+c=IN IP4 172.27.35.55
+b=TIAS:64000
+a=rtcp:4005 IN IP4 172.27.35.55
+a=sendrecv
+a=rtpmap:96 speex/16000
+a=rtpmap:120 telephone-event/16000
+a=fmtp:120 0-16
+a=ssrc:1656852404 cname:25ba3d503e2ac64f
+m=text 4006 RTP/AVP 100 98
+c=IN IP4 172.27.35.55
+a=rtcp:4007 IN IP4 172.27.35.55
+a=sendrecv
+a=rtpmap:100 red/1000
+a=fmtp:100 98/98/98
+a=rtpmap:98 t140/1000
+a=ssrc:999566244 cname:25ba3d503e2ac64f
+
+--end msg--
+[CALL 1 | UAS] CONNECTING (lastStatus=200)
+18:30:36.626           pjsua_core.c !.RX 1147 bytes Response msg 200/INVITE/cseq=25345 (rdata0x799924001308) from UDP 127.0.0.1:5062:
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport=5060;received=127.0.0.1;branch=z9hG4bKPj3bfc768d-c117-40d6-802d-dad2a2a69a0c
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+CSeq: 25345 INVITE
+Allow: PRACK, INVITE, ACK, BYE, CANCEL, UPDATE, INFO, SUBSCRIBE, NOTIFY, REFER, MESSAGE, OPTIONS
+Contact: <sip:uas@127.0.0.1:5062>
+Supported: replaces, 100rel, timer, norefersub
+Session-Expires: 1800;refresher=uac
+Require: timer
+Content-Type: application/sdp
+Content-Length:  525
+
+v=0
+o=- 4005558035 4005558036 IN IP4 172.27.35.55
+s=pjmedia
+b=AS:84
+t=0 0
+a=X-nat:0
+m=audio 4004 RTP/AVP 96 120
+c=IN IP4 172.27.35.55
+b=TIAS:64000
+a=rtcp:4005 IN IP4 172.27.35.55
+a=sendrecv
+a=rtpmap:96 speex/16000
+a=rtpmap:120 telephone-event/16000
+a=fmtp:120 0-16
+a=ssrc:1656852404 cname:25ba3d503e2ac64f
+m=text 4006 RTP/AVP 100 98
+c=IN IP4 172.27.35.55
+a=rtcp:4007 IN IP4 172.27.35.55
+a=sendrecv
+a=rtpmap:100 red/1000
+a=fmtp:100 98/98/98
+a=rtpmap:98 t140/1000
+a=ssrc:999566244 cname:25ba3d503e2ac64f
+
+--end msg--
+[CALL 0 | UAC] CONNECTING (lastStatus=200)
+18:30:36.626      inv0x62705be364f0  ....SDP negotiation done: Success
+18:30:36.626          pjsua_media.c  .....Call 0: updating media..
+18:30:36.626          pjsua_media.c  .......Media stream call00:0 is destroyed
+18:30:36.626      udp0x62705be37870  ......UDP media transport started
+18:30:36.626            pjsua_aud.c  ......Audio channel update for index 0 for call 0...
+18:30:36.626     strm0x79992400d098  .......VAD temporarily disabled
+18:30:36.626      udp0x62705be37870  .......UDP media transport attached
+18:30:36.626     strm0x79992400d098  .......Encoder stream started
+18:30:36.626     strm0x79992400d098  .......Decoder stream started
+18:30:36.626          conf_thread.c  ........Add port 2 (sip:uas@127.0.0.1:5062) queued
+18:30:36.626          pjsua_media.c  ......audio updated, stream #0: speex (sendrecv)
+18:30:36.626          pjsua_media.c  .......Media stream call00:1 is destroyed
+18:30:36.626      udp0x62705be3c870  ......UDP media transport started
+18:30:36.626            pjsua_txt.c  ......Text channel update for index 1 for call 0...
+18:30:36.626      udp0x62705be3c870  .......UDP media transport attached
+18:30:36.626           txt_stream.c  .......Text stream tstrm0x799924021248 created
+18:30:36.626    tstrm0x799924021248  .......Encoder stream started
+18:30:36.626    tstrm0x799924021248  .......Decoder stream started
+18:30:36.626          pjsua_media.c  ......text updated, stream #1: t140 (sendrecv)
+18:30:36.626           pjsua_core.c  .....TX 362 bytes Request msg ACK/cseq=25345 (tdta0x799924026c30) to UDP 127.0.0.1:5062:
+ACK sip:uas@127.0.0.1:5062 SIP/2.0
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport;branch=z9hG4bKPj26a9152a-b176-4d26-a648-7319a4a193e0
+Max-Forwards: 70
+From: sip:uac@127.0.0.1;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: sip:uas@127.0.0.1;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+CSeq: 25345 ACK
+Content-Length:  0
+
+
+--end msg--
+[CALL 0 | UAC] CONFIRMED (lastStatus=200)
+18:30:36.626           pjsua_core.c !.RX 362 bytes Request msg ACK/cseq=25345 (rdata0x79992c02d468) from UDP 127.0.0.1:5060:
+ACK sip:uas@127.0.0.1:5062 SIP/2.0
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport;branch=z9hG4bKPj26a9152a-b176-4d26-a648-7319a4a193e0
+Max-Forwards: 70
+From: sip:uac@127.0.0.1;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: sip:uas@127.0.0.1;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+CSeq: 25345 ACK
+Content-Length:  0
+
+
+--end msg--
+[CALL 1 | UAS] CONFIRMED (lastStatus=200)
+18:30:36.643          conf_thread.c !.Added port 1 (sip:uac@127.0.0.1), port count=2
+18:30:36.643          conf_thread.c  .Added port 2 (sip:uas@127.0.0.1:5062), port count=3
+18:30:37.283     strm0x79992400d098 !VAD re-enabled
+18:30:37.283     strm0x62705be4f638 !VAD re-enabled
+18:30:37.626           pjsua_call.c !Hangup all calls..
+18:30:37.626           pjsua_call.c  .Call 0 hanging up: code=0..
+18:30:37.626          pjsua_media.c  ..Call 0: deinitializing media..
+18:30:37.626          pjsua_media.c  ...  [CONFIRMED] To: sip:uas@127.0.0.1;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+    Call time: 00h:00m:01s, 1st res in 2 ms, conn in 702ms
+    #0 audio speex @16kHz, sendrecv, peer=172.27.35.55:4004
+       SRTP status: Not active Crypto-suite: 
+       RX pt=96, last update:00h:00m:00.743s ago
+          total 32pkt 2.1KB (3.4KB +IP hdr) @avg=17.4Kbps/27.6Kbps
+          pkt loss=0 (0.0%), discrd=0 (0.0%), dup=0 (0.0%), reord=0 (0.0%)
+                (msec)    min     avg     max     last    dev
+          loss period:   0.000   0.000   0.000   0.000   0.000
+          jitter     :   0.000   0.042   0.125   0.125   0.046
+       TX pt=96, ptime=20, last update:00h:00m:00.743s ago
+          total 32pkt 2.1KB (3.4KB +IP hdr) @avg=17.4Kbps/27.6Kbps
+          pkt loss=0 (0.0%), dup=0 (0.0%), reorder=0 (0.0%)
+                (msec)    min     avg     max     last    dev 
+          loss period:   0.000   0.000   0.000   0.000   0.000
+          jitter     :   0.000   0.000   0.000   0.000   0.000
+       RTT msec      :   0.000   0.000   0.000   0.000   0.000
+    #1 text t140, sendrecv, peer=172.27.35.55:4006
+       SRTP status: Not active Crypto-suite: 
+       RX pt=98, red=100(lvl=2) last update:00h:00m:00.700s ago
+          total 1pkt 0B (40B +IP hdr) @avg=0bps/320bps
+          pkt loss=0 (0.0%), discrd=0 (0.0%), dup=0 (0.0%), reord=0 (0.0%)
+                (msec)    min     avg     max     last    dev
+          loss period:   0.000   0.000   0.000   0.000   0.000
+          jitter     :  -0.001   0.000   0.000   0.000   0.000
+       TX pt=98, red=100(lvl=2), last update:00h:00m:00.701s ago
+          total 0pkt 0B (0B +IP hdr) @avg=0bps/0bps
+          pkt loss=0 (0.0%), dup=0 (0.0%), reorder=0 (0.0%)
+                (msec)    min     avg     max     last    dev 
+          loss period:   0.000   0.000   0.000   0.000   0.000
+          jitter     :   0.000   0.000   0.000   0.000   0.000
+       RTT msec      :   0.000   0.000   0.000   0.000   0.000
+18:30:37.626          conf_thread.c  .....Remove port 2 queued
+18:30:37.626     strm0x79992400d098  ....Stream destroying
+18:30:37.626      udp0x62705be37870  ....UDP media transport detached
+18:30:37.626          pjsua_media.c  ....Media stream call00:0 is destroyed
+18:30:37.626            pjsua_txt.c  ....Stopping text stream..
+18:30:37.626    tstrm0x799924021248  .....Stream destroying
+18:30:37.627      udp0x62705be3c870  .....UDP media transport detached
+18:30:37.627    tstrm0x799924021248  .....Stream destroyed
+18:30:37.627          pjsua_media.c  ....Media stream call00:1 is destroyed
+18:30:37.627     srtp0x62705be37ea0  ...Destroying SRTP transport
+18:30:37.627      udp0x62705be37870  ...UDP media transport destroying
+18:30:37.627     srtp0x62705be3fab0  ...Destroying SRTP transport
+18:30:37.627      udp0x62705be3c870  ...UDP media transport destroying
+18:30:37.627      udp0x62705be3c870  ...UDP media transport destroyed
+18:30:37.627     srtp0x62705be3fab0  ...SRTP transport destroyed
+[CALL 0 | UAC] DISCONNECTED (lastStatus=200)
+18:30:37.627           pjsua_core.c  .....TX 362 bytes Request msg BYE/cseq=25347 (tdta0x62705be2fd80) to UDP 127.0.0.1:5062:
+BYE sip:uas@127.0.0.1:5062 SIP/2.0
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport;branch=z9hG4bKPja15917f7-865f-4cd7-b2a0-9ac41f5a7567
+Max-Forwards: 70
+From: sip:uac@127.0.0.1;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: sip:uas@127.0.0.1;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+CSeq: 25347 BYE
+Content-Length:  0
+
+
+--end msg--
+18:30:37.627           pjsua_call.c  .Call 1 hanging up: code=0..
+18:30:37.627          pjsua_media.c  ..Call 1: deinitializing media..
+18:30:37.627          pjsua_media.c  ...  [CONFIRMED] To: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+    Call time: 00h:00m:01s, 1st res in 1 ms, conn in 703ms
+    #0 audio speex @16kHz, sendrecv, peer=172.27.35.55:4000
+       SRTP status: Not active Crypto-suite: 
+       RX pt=96, last update:00h:00m:00.744s ago
+          total 32pkt 2.1KB (3.4KB +IP hdr) @avg=17.4Kbps/27.6Kbps
+          pkt loss=0 (0.0%), discrd=0 (0.0%), dup=0 (0.0%), reord=0 (0.0%)
+                (msec)    min     avg     max     last    dev
+          loss period:   0.000   0.000   0.000   0.000   0.000
+          jitter     :   0.000   0.041   0.062   0.062   0.029
+       TX pt=96, ptime=20, last update:00h:00m:00.001s ago
+          total 32pkt 2.1KB (3.4KB +IP hdr) @avg=17.4Kbps/27.6Kbps
+          pkt loss=0 (0.0%), dup=0 (0.0%), reorder=0 (0.0%)
+                (msec)    min     avg     max     last    dev 
+          loss period:   0.000   0.000   0.000   0.000   0.000
+          jitter     :   0.000   0.050   0.125   0.125   0.061
+       RTT msec      :   0.091   0.160   0.228   0.091   0.068
+    #1 text t140, sendrecv, peer=172.27.35.55:4002
+       SRTP status: Not active Crypto-suite: 
+       RX pt=98, red=100(lvl=2) last update:00h:00m:00.702s ago
+          total 1pkt 0B (40B +IP hdr) @avg=0bps/319bps
+          pkt loss=0 (0.0%), discrd=0 (0.0%), dup=0 (0.0%), reord=0 (0.0%)
+                (msec)    min     avg     max     last    dev
+          loss period:   0.000   0.000   0.000   0.000   0.000
+          jitter     :  -0.001   0.000   0.000   0.000   0.000
+       TX pt=98, red=100(lvl=2), last update:00h:00m:00.000s ago
+          total 0pkt 0B (0B +IP hdr) @avg=0bps/0bps
+          pkt loss=0 (0.0%), dup=0 (0.0%), reorder=0 (0.0%)
+                (msec)    min     avg     max     last    dev 
+          loss period:   0.000   0.000   0.000   0.000   0.000
+          jitter     :   0.000   0.000   0.000   0.000   0.000
+       RTT msec      :   0.000   0.000   0.000   0.000   0.000
+18:30:37.627           pjsua_core.c !.RX 362 bytes Request msg BYE/cseq=25347 (rdata0x79992c026438) from UDP 127.0.0.1:5060:
+BYE sip:uas@127.0.0.1:5062 SIP/2.0
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport;branch=z9hG4bKPja15917f7-865f-4cd7-b2a0-9ac41f5a7567
+Max-Forwards: 70
+From: sip:uac@127.0.0.1;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: sip:uas@127.0.0.1;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+CSeq: 25347 BYE
+Content-Length:  0
+
+
+--end msg--
+18:30:37.628          conf_thread.c !.....Remove port 1 queued
+18:30:37.628     strm0x62705be4f638  ....Stream destroying
+18:30:37.628      udp0x79992c0142f0  ....UDP media transport detached
+18:30:37.628          pjsua_media.c  ....Media stream call01:0 is destroyed
+18:30:37.628            pjsua_txt.c  ....Stopping text stream..
+18:30:37.628    tstrm0x62705be62aa8  .....Stream destroying
+18:30:37.628      udp0x79992c019450  .....UDP media transport detached
+18:30:37.628    tstrm0x62705be62aa8  .....Stream destroyed
+18:30:37.628          pjsua_media.c  ....Media stream call01:1 is destroyed
+18:30:37.628     srtp0x79992c014920  ...Destroying SRTP transport
+18:30:37.628      udp0x79992c0142f0  ...UDP media transport destroying
+18:30:37.628     srtp0x79992c01c690  ...Destroying SRTP transport
+18:30:37.628      udp0x79992c019450  ...UDP media transport destroying
+18:30:37.628      udp0x79992c019450  ...UDP media transport destroyed
+18:30:37.628     srtp0x79992c01c690  ...SRTP transport destroyed
+[CALL 1 | UAS] DISCONNECTED (lastStatus=200)
+18:30:37.628           pjsua_core.c  .....TX 369 bytes Request msg BYE/cseq=32726 (tdta0x62705be3ff70) to UDP 127.0.0.1:5060:
+BYE sip:uac@127.0.0.1:5060;ob SIP/2.0
+Via: SIP/2.0/UDP 127.0.0.1:5062;rport;branch=z9hG4bKPja251bfd8-e7e4-4816-8b75-6b1e1ef33337
+Max-Forwards: 70
+From: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+To: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+CSeq: 32726 BYE
+Content-Length:  0
+
+
+--end msg--
+18:30:37.628           pjsua_core.c !.RX 369 bytes Request msg BYE/cseq=32726 (rdata0x799924001308) from UDP 127.0.0.1:5062:
+BYE sip:uac@127.0.0.1:5060;ob SIP/2.0
+Via: SIP/2.0/UDP 127.0.0.1:5062;rport;branch=z9hG4bKPja251bfd8-e7e4-4816-8b75-6b1e1ef33337
+Max-Forwards: 70
+From: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+To: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+CSeq: 32726 BYE
+Content-Length:  0
+
+
+--end msg--
+18:30:37.628           pjsua_core.c !.......TX 352 bytes Response msg 200/BYE/cseq=25347 (tdta0x799924020ac0) to UDP 127.0.0.1:5060:
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport=5060;received=127.0.0.1;branch=z9hG4bKPja15917f7-865f-4cd7-b2a0-9ac41f5a7567
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+CSeq: 25347 BYE
+Content-Length:  0
+
+
+--end msg--
+18:30:37.628           pjsua_core.c !.......TX 352 bytes Response msg 200/BYE/cseq=32726 (tdta0x79992c019500) to UDP 127.0.0.1:5062:
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 127.0.0.1:5062;rport=5062;received=127.0.0.1;branch=z9hG4bKPja251bfd8-e7e4-4816-8b75-6b1e1ef33337
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+To: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+CSeq: 32726 BYE
+Content-Length:  0
+
+
+--end msg--
+18:30:37.628           pjsua_core.c !.RX 352 bytes Response msg 200/BYE/cseq=32726 (rdata0x799924029ca8) from UDP 127.0.0.1:5060:
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 127.0.0.1:5062;rport=5062;received=127.0.0.1;branch=z9hG4bKPja251bfd8-e7e4-4816-8b75-6b1e1ef33337
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+To: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+CSeq: 32726 BYE
+Content-Length:  0
+
+
+--end msg--
+18:30:37.628           pjsua_core.c !.RX 352 bytes Response msg 200/BYE/cseq=25347 (rdata0x79992c0108c8) from UDP 127.0.0.1:5062:
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 127.0.0.1:5060;rport=5060;received=127.0.0.1;branch=z9hG4bKPja15917f7-865f-4cd7-b2a0-9ac41f5a7567
+Call-ID: c4c0c22e-d9d2-47aa-9450-09963e7f43d9
+From: <sip:uac@127.0.0.1>;tag=77495099-5465-4a49-a438-2c5f22e37a66
+To: <sip:uas@127.0.0.1>;tag=9041974c-860c-4974-8050-9c7cdd3a3032
+CSeq: 25347 BYE
+Content-Length:  0
+
+
+--end msg--
+18:30:37.643          conf_thread.c !.Stop any transmission from port 2 (sip:uas@127.0.0.1:5062)
+18:30:37.643          conf_thread.c  .Removing port 2 (sip:uas@127.0.0.1:5062)
+18:30:37.643          conf_thread.c  .Removed port 2, port count=2
+18:30:37.643      udp0x62705be37870  .UDP media transport destroyed
+18:30:37.643     srtp0x62705be37ea0  .SRTP transport destroyed
+18:30:37.643     strm0x79992400d098  .Stream destroyed
+18:30:37.643          conf_thread.c  .Stop any transmission from port 1 (sip:uac@127.0.0.1)
+18:30:37.643          conf_thread.c  .Removing port 1 (sip:uac@127.0.0.1)
+18:30:37.643          conf_thread.c  .Removed port 1, port count=1
+18:30:37.643      udp0x79992c0142f0  .UDP media transport destroyed
+18:30:37.643     srtp0x79992c014920  .SRTP transport destroyed
+18:30:37.643     strm0x62705be4f638  .Stream destroyed
+18:30:38.129           pjsua_core.c !Shutting down, flags=0...
+18:30:38.129           pjsua_core.c  PJSUA state changed: RUNNING --> CLOSING
+18:30:38.132           pjsua_call.c  .Hangup all calls..
+18:30:38.132           pjsua_pres.c  .Shutting down presence..
+18:30:38.628            pjsua_aud.c  .Closing sound device after idle for 1 second(s)
+18:30:38.628            pjsua_aud.c  ..Closing null sound device..
+18:30:39.139           pjsua_core.c  .Destroying...
+18:30:39.139        sip_transport.c  .Transport udp0x62705be2e270 shutting down, force=0
+18:30:39.139        sip_transport.c  .Transport udp0x62705be31c20 shutting down, force=0
+18:30:39.139          pjsua_media.c  .Shutting down media..
+18:30:39.150          conf_thread.c  ...Stop any transmission from port 0 (Master/sound)
+18:30:39.150          conf_thread.c  ...Removing port 0 (Master/sound)
+18:30:39.150          conf_thread.c  ...Removed port 0, port count=0
+18:30:39.150          conf_thread.c  ..Audio conference bridge destroyed
+18:30:39.151      sip_transaction.c  .Stopping transaction layer module
+18:30:39.151      sip_transaction.c  .Stopped transaction layer module
+18:30:39.151         sip_endpoint.c  .Module "mod-pjsua-options" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-pjsua-im" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-unsolicited-mwi" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-pjsua-pres" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-pjsua" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-stateful-util" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-refer" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-mwi" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-dlg_even" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-presence" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-evsub" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-invite" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-100rel" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-ua" unregistered
+18:30:39.151      sip_transaction.c  .Transaction layer module destroyed
+18:30:39.151         sip_endpoint.c  .Module "mod-tsx-layer" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-msg-print" unregistered
+18:30:39.151         sip_endpoint.c  .Module "mod-pjsua-log" unregistered
+18:30:39.152      udp0x62705be2e270  .SIP UDP transport destroyed
+18:30:39.154      udp0x62705be31c20  .SIP UDP transport destroyed
+18:30:39.154                timer.c  .Dumping timer heap:
+18:30:39.154                timer.c  .  Cur size: 0 entries, max: 262142
+18:30:39.154         sip_endpoint.c  .Endpoint 0x62705b191440 destroyed
+18:30:39.154           pjsua_core.c  .PJSUA state changed: CLOSING --> NULL
+18:30:39.154           pjsua_core.c  .PJSUA destroyed...
